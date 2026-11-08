@@ -2,7 +2,7 @@
 name = "warden-edr"
 version = "0.1.0"
 edition = "2021"
-authors = ["0xlazorr <contact@example.com>"]
+authors = ["0xlazorr <maintainers@example.com>"]
 description = "Lightweight Linux Endpoint Detection & Response (EDR) and Memory Anomaly Hunter in Rust"
 license = "MIT"
 
